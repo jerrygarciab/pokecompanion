@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "functions": {
+    "api/**/*.ts": {
+      "runtime": "@vercel/node@3",
+      "maxDuration": 30
+    }
+  },
+  "routes": [
+    {
+      "src": "/api/auth/(.*)",
+      "dest": "/api/auth/$1"
+    },
+    {
+      "src": "/api/pokemon/(.*)",
+      "dest": "/api/pokemon/$1"
+    },
+    {
+      "src": "/api/teams/(.*)",
+      "dest": "/api/teams/$1"
+    },
+    {
+      "src": "/api/ai/(.*)",
+      "dest": "/api/ai/$1"
+    }
+  ]
+}

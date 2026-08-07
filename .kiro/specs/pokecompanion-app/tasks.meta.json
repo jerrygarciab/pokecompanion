@@ -1,0 +1,1442 @@
+{
+  "pbtResults": {
+    "1.4 Write property test for feature flag resolution (Property 16)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786128855939
+    },
+    "4.2 Write property test for credential validation (Property 3)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786129152411
+    },
+    "3.8 Write property test for input sanitization (Property 14)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786129265333
+    },
+    "3.6 Write property test for rate limiting (Property 15)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786129275015
+    },
+    "3.4 Write property test for request validation (Property 13)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786129317440
+    },
+    "6.4 Write property test for generic auth error messages (Property 1)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786129782122
+    },
+    "6.5 Write property test for account lockout (Property 2)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786129842448
+    },
+    "7.2 Write property test for viewport breakpoint logic (Property 17)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786130010837
+    },
+    "8.2 Write property test for API cache TTL behavior (Property 5)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786130276095
+    },
+    "12.3 Write property test for sync retry with exponential backoff (Property 19)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786130681735
+    },
+    "9.2 Write property test for Pokémon search and filter correctness (Property 4)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786130697493
+    },
+    "11.3 Write property test for last-write-wins sync resolution (Property 10)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786131037926
+    },
+    "13.3 Write property test for daily AI request limit (Property 18)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786131313283
+    },
+    "13.5 Write property test for conversation context window (Property 6)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786131399950
+    },
+    "15.7 Write property test for default Pokémon build constraints (Property 7)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786132659301
+    },
+    "15.6 Write property test for add-to-team targets first empty slot (Property 8)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786132673717
+    },
+    "15.8 Write property test for type coverage calculation (Property 9)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786132728920
+    },
+    "16.3 Write property test for battle response character limit (Property 12)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786133056868
+    },
+    "16.6 Write property test for battle state accumulation (Property 11)": {
+      "status": "passed",
+      "lastRunTimestamp": 1786133511317
+    }
+  },
+  "executionHistory": {
+    "1.1 Initialize Expo project with Expo Router and configure web/native targets": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972113
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128089204
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128666326
+      }
+    ],
+    "1.2 Set up Vercel serverless function project structure": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972557
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128090048
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128667060
+      }
+    ],
+    "1.3 Implement feature flag system (`api/_lib/features.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972589
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128672270
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128769659
+      }
+    ],
+    "1.4 Write property test for feature flag resolution (Property 16)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972625
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128775707
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128918309
+      }
+    ],
+    "1.5 Set up Supabase client factory and environment configuration": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972658
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128673041
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128770652
+      }
+    ],
+    "2.1 Create Supabase migration for database schema": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972711
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128673848
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128771456
+      }
+    ],
+    "2.2 Create Supabase migration for Row Level Security policies": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972742
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128776523
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128920059
+      }
+    ],
+    "3.1 Implement CORS middleware (`api/_middleware/cors.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972781
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128777363
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128919095
+      }
+    ],
+    "3.2 Implement auth middleware (`api/_middleware/auth.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972813
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128778248
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128917418
+      }
+    ],
+    "3.3 Implement Zod validation middleware (`api/_middleware/validate.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972855
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128924657
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129166934
+      }
+    ],
+    "3.4 Write property test for request validation (Property 13)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972889
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129174020
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129333976
+      }
+    ],
+    "3.5 Implement rate limiting middleware (`api/_middleware/rate-limit.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972923
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128925505
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129167750
+      }
+    ],
+    "3.6 Write property test for rate limiting (Property 15)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972955
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129174879
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129334690
+      }
+    ],
+    "3.7 Implement input sanitization (`api/_middleware/sanitize.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127972990
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128926410
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129168722
+      }
+    ],
+    "3.8 Write property test for input sanitization (Property 14)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973020
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129175902
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129335640
+      }
+    ],
+    "4.1 Implement shared Zod schemas (`api/_lib/schemas.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973048
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128779122
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128916542
+      }
+    ],
+    "4.2 Write property test for credential validation (Property 3)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973080
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128927323
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129169758
+      }
+    ],
+    "5. Checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973114
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786134132189
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786134169079
+      }
+    ],
+    "6.1 Implement sign-in API route (`api/auth/sign-in.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973147
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129344539
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129698123
+      }
+    ],
+    "6.2 Implement sign-up API route (`api/auth/sign-up.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973180
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129345524
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129699068
+      }
+    ],
+    "6.3 Implement account lockout logic": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973216
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129346250
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129699987
+      }
+    ],
+    "6.4 Write property test for generic auth error messages (Property 1)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973256
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129706569
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129934753
+      }
+    ],
+    "6.5 Write property test for account lockout (Property 2)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973288
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129707452
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129935666
+      }
+    ],
+    "6.6 Implement Google OAuth route (`api/auth/google.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973320
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129347112
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129700960
+      }
+    ],
+    "6.7 Implement session refresh and sign-out routes": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973354
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129347997
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129701700
+      }
+    ],
+    "6.8 Implement client-side auth store and sign-in/sign-up screens": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973382
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129708308
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129936544
+      }
+    ],
+    "7.1 Implement breakpoint hook and ResponsiveLayout component": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973413
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129709161
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129937727
+      }
+    ],
+    "7.2 Write property test for viewport breakpoint logic (Property 17)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973440
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129948766
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130109591
+      }
+    ],
+    "8.1 Implement PokeAPI MCP client with server-side caching (`api/_lib/pokeapi.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973472
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129949786
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130110373
+      }
+    ],
+    "8.2 Write property test for API cache TTL behavior (Property 5)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973508
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130120338
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130291040
+      }
+    ],
+    "8.3 Implement Pokémon API routes": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973542
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130121182
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130291906
+      }
+    ],
+    "9.1 Implement Pokémon list screen with virtualized scrolling": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973573
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130302141
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130560104
+      }
+    ],
+    "9.2 Write property test for Pokémon search and filter correctness (Property 4)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973610
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130567735
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130880630
+      }
+    ],
+    "9.3 Implement Pokémon detail screen": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973639
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130302986
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130560988
+      }
+    ],
+    "9.4 Implement Pokédex responsive layout": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973672
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130568573
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130879035
+      }
+    ],
+    "10. Checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973705
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786134183404
+      }
+    ],
+    "11.1 Implement team CRUD API routes": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973739
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130569423
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130880988
+      }
+    ],
+    "11.2 Implement team sync API route (`api/teams/sync.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973773
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130899964
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131227788
+      }
+    ],
+    "11.3 Write property test for last-write-wins sync resolution (Property 10)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973811
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130900851
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131228821
+      }
+    ],
+    "12.1 Configure TanStack Query with AsyncStorage persister": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973847
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130122075
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130292708
+      }
+    ],
+    "12.2 Implement offline detection and sync queue": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973889
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130303832
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130561799
+      }
+    ],
+    "12.3 Write property test for sync retry with exponential backoff (Property 19)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973922
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130570534
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130878179
+      }
+    ],
+    "12.4 Implement offline UI indicators": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127973958
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130571208
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130881860
+      }
+    ],
+    "13.1 Implement OpenAI client with token budget (`api/_lib/openai.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974093
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130901767
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131225942
+      }
+    ],
+    "13.2 Implement daily AI usage tracking and enforcement": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974125
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130902662
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131226831
+      }
+    ],
+    "13.3 Write property test for daily AI request limit (Property 18)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974168
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131233685
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131326050
+      }
+    ],
+    "13.4 Implement AI context window builder": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974199
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131234584
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131326799
+      }
+    ],
+    "13.5 Write property test for conversation context window (Property 6)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974230
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131336174
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131723917
+      }
+    ],
+    "14. Checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974270
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786134197771
+      }
+    ],
+    "15.1 Implement Team Builder AI agent route (`api/ai/team-builder.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974295
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131337007
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131723014
+      }
+    ],
+    "15.2 Implement Team Builder chat UI": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974353
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131337856
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131724792
+      }
+    ],
+    "15.3 Implement ChatView shared component": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974384
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131338758
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131725637
+      }
+    ],
+    "15.4 Implement TeamCard component with slot interactions": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974414
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131740531
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132569096
+      }
+    ],
+    "15.5 Implement slot management logic (add-to-team, first-empty-slot)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974455
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131741339
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132570100
+      }
+    ],
+    "15.6 Write property test for add-to-team targets first empty slot (Property 8)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974488
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132584084
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132745761
+      }
+    ],
+    "15.7 Write property test for default Pokémon build constraints (Property 7)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974524
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132584884
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132746582
+      }
+    ],
+    "15.8 Write property test for type coverage calculation (Property 9)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974560
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132585778
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132747484
+      }
+    ],
+    "15.9 Implement Team Builder responsive layout": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974589
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131742280
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132570908
+      }
+    ],
+    "16.1 Implement Battle Assistant AI agent route (`api/ai/battle-assistant.ts`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974623
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132761361
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132990629
+      }
+    ],
+    "16.2 Implement battle response formatter (280 char limit)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974654
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132762121
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132988854
+      }
+    ],
+    "16.3 Write property test for battle response character limit (Property 12)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974683
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132995898
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133418184
+      }
+    ],
+    "16.4 Implement Battle Assistant chat UI": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974876
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132762990
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132989658
+      }
+    ],
+    "16.5 Implement BattleState management (Zustand `battleStore`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974922
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132996817
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133419434
+      }
+    ],
+    "16.6 Write property test for battle state accumulation (Property 11)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974958
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133426322
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133622406
+      }
+    ],
+    "16.7 Implement BattleStatePanel component": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127974994
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132997627
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133420221
+      }
+    ],
+    "16.8 Implement Battle Assistant responsive layout": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127975024
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132998557
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133420972
+      }
+    ],
+    "17. Checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127975058
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786134202515
+      }
+    ],
+    "18.1 Implement settings screen and AI usage route": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127975091
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133427118
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133623268
+      }
+    ],
+    "19.1 Wire all providers in root layout (`app/_layout.tsx`)": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127975123
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133628524
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133760988
+      }
+    ],
+    "19.2 Implement 404 page and navigation guards": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127975156
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133629362
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133761892
+      }
+    ],
+    "19.3 Write integration tests for auth flow": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127975190
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133766634
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786134123572
+      }
+    ],
+    "19.4 Write integration tests for team CRUD and offline sync": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127975227
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133767433
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786134124441
+      }
+    ],
+    "19.5 Write integration tests for AI chat flow": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127975257
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133768305
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786134125273
+      }
+    ],
+    "19.6 Write unit tests for UI components": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127975289
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133769137
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786134126190
+      }
+    ],
+    "20. Final checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "9415c812-9e7f-40ce-9dba-27cc6e08e895",
+        "chatSessionId": "sess_28aede0d-8995-4cfc-9aa4-b6d6e45cd14b",
+        "timestamp": 1786127975317
+      },
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786134207465
+      }
+    ],
+    "1. Project scaffolding and core configuration": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128918353
+      }
+    ],
+    "2. Database schema and security policies": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786128920103
+      }
+    ],
+    "4. Shared Zod schemas and validation utilities": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129169803
+      }
+    ],
+    "3. API middleware layer": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129335706
+      }
+    ],
+    "6. Authentication system": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786129936611
+      }
+    ],
+    "7. Responsive layout system": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130109651
+      }
+    ],
+    "8. PokeAPI data layer and caching": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130291972
+      }
+    ],
+    "9. Pokédex feature (client)": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130880677
+      }
+    ],
+    "12. Offline-first infrastructure": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786130881903
+      }
+    ],
+    "11. Team persistence and CRUD": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131228859
+      }
+    ],
+    "13. AI agent infrastructure": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786131724011
+      }
+    ],
+    "15. Team Builder feature": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786132747536
+      }
+    ],
+    "16. Battle Assistant feature": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133622453
+      }
+    ],
+    "18. Settings and AI usage": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786133623309
+      }
+    ],
+    "19. Integration wiring and testing": [
+      {
+        "executionId": "f170034c-9f28-417a-813d-6452494ef042",
+        "chatSessionId": "sess_e6859b5e-7705-42cb-a36f-d65110220688",
+        "timestamp": 1786134126266
+      }
+    ]
+  }
+}

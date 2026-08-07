@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Auto-document exported functions",
+      "trigger": "PostFileSave",
+      "description": "Scans saved TypeScript files for exported functions missing TSDoc comments and adds documentation with description, @param, @returns, and @example.",
+      "matcher": "\\.(ts|tsx)$",
+      "action": {
+        "type": "agent",
+        "prompt": "Scan the file that was just saved for exported functions (named exports, default exports, and exported arrow functions) that are missing a TSDoc comment block (/** ... */) directly above them.\n\nFor each undocumented exported function found, add a TSDoc comment block immediately above it with:\n1. A brief one-line description of what the function does\n2. @param tags for each parameter with a description\n3. @returns tag describing the return value\n4. @example tag with a short usage example in a TypeScript code fence\n\nRules:\n- Do NOT modify functions that already have a /** ... */ comment block above them\n- Do NOT document unexported/internal helper functions\n- Do NOT change any existing code or logic — only add comment blocks\n- Use present tense for descriptions (e.g., \"Fetches\", \"Validates\", \"Returns\")\n- Keep descriptions concise and developer-friendly\n- Infer purpose from function name, parameters, body logic, and surrounding context"
+      }
+    }
+  ]
+}
