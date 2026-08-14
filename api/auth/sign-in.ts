@@ -3,6 +3,7 @@ import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { isAccountLocked, recordAuthAttempt, LOCKOUT_MESSAGE } from '../_lib/lockout';
 import { signInSchema } from '../_lib/schemas';
 import { supabaseAdmin } from '../_lib/supabase';
+import { corsMiddleware } from '../_middleware/cors';
 
 /**
  * POST /api/auth/sign-in
@@ -14,21 +15,30 @@ import { supabaseAdmin } from '../_lib/supabase';
  * - Returns generic error on failure (no field-specific hints)
  * - Sets secure session cookie on success
  */
-export default async function handler(req: VercelRequest, res: VercelResponse) {
+export default async function handler(req: VercelRequest, res: VercelResponse): Promise<void> {
+  // Run CORS middleware
+  let corsHandled = false;
+  await corsMiddleware(req, res, async () => {
+    corsHandled = true;
+  });
+  if (!corsHandled) return;
+
   if (req.method !== 'POST') {
-    return res.status(405).json({ error: 'Method not allowed' });
+    res.status(405).json({ error: 'Method not allowed' });
+    return;
   }
 
   // Validate request body
   const parsed = signInSchema.safeParse(req.body);
   if (!parsed.success) {
-    return res.status(400).json({
+    res.status(400).json({
       error: 'Validation failed',
       issues: parsed.error.issues.map((i) => ({
         field: i.path.join('.'),
         message: i.message,
       })),
     });
+    return;
   }
 
   const { email, password } = parsed.data;
@@ -40,7 +50,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   // Check account lockout before attempting authentication
   const locked = await isAccountLocked(email);
   if (locked) {
-    return res.status(423).json({ error: LOCKOUT_MESSAGE });
+    res.status(423).json({ error: LOCKOUT_MESSAGE });
+    return;
   }
 
   // Attempt authentication via Supabase Auth
@@ -54,9 +65,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     await recordAuthAttempt(email, false, ipAddress);
 
     // Return generic error message (Requirement 1.4: no field-specific hints)
-    return res.status(401).json({
+    res.status(401).json({
       error: 'The email or password is incorrect.',
     });
+    return;
   }
 
   // Record successful attempt (resets lockout counter)
@@ -74,7 +86,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     `refresh_token=${refresh_token}; HttpOnly; Secure; SameSite=Lax; Path=/api/auth/refresh; Expires=${refreshExpiry}`,
   ]);
 
-  return res.status(200).json({
+  res.status(200).json({
     user: {
       id: data.user.id,
       email: data.user.email,

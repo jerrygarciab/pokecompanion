@@ -96,6 +96,13 @@ PokéCompanion is a cross-platform companion app for Pokémon trainers. It helps
 - Pokémon stats, types, moves, abilities, matchups, evolution chains
 - Cached at backend layer for performance
 
+### API Configuration
+
+- **Base URL module:** `lib/apiConfig.ts` — single source of truth for the backend API URL
+- All client-side code imports `API_BASE` from this module (never reads `EXPO_PUBLIC_API_URL` directly or hardcodes paths)
+- Resolves to `EXPO_PUBLIC_API_URL` env var at build time (e.g., `http://localhost:3000` in dev)
+- Fetch calls use `${API_BASE}/api/...` pattern consistently across all screens and stores
+
 ### Offline Support
 
 - Local-first approach using TanStack Query with persistence (or WatermelonDB)
@@ -170,7 +177,7 @@ User
 - Row Level Security (RLS) on all database tables
 - Input validation on every API request (Zod schemas)
 - Rate limiting on AI endpoints (global)
-- CORS locked to app domain
+- CORS locked to app domain (via `corsMiddleware` applied to every API route handler)
 - HTTPS everywhere (Vercel default)
 - Prompt injection mitigation (sandboxed user input to agents)
 - Token budget per AI request (prevents runaway costs)

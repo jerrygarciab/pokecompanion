@@ -30,7 +30,7 @@ const THEME_OPTIONS: { value: ThemeOption; label: string }[] = [
   { value: 'dark', label: 'Dark' },
 ];
 
-const API_BASE = process.env.EXPO_PUBLIC_API_URL ?? '';
+import { API_BASE } from '../../../../lib/apiConfig';
 
 // --- Component ---
 

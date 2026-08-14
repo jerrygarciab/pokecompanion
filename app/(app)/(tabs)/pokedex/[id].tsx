@@ -1,3 +1,4 @@
+import { API_BASE } from '../../../../lib/apiConfig';
 import { useQuery } from '@tanstack/react-query';
 import { useLocalSearchParams } from 'expo-router';
 import React from 'react';
@@ -188,14 +189,14 @@ function getTypeEffectiveness(types: PokemonType[]) {
 // --- Fetch functions ---
 
 async function fetchPokemonDetail(id: string): Promise<PokemonData> {
-  const response = await fetch(`/api/pokemon/${id}`);
+  const response = await fetch(`${API_BASE}/api/pokemon/${id}`);
   if (!response.ok) throw new Error('Failed to fetch Pokémon detail');
   return response.json();
 }
 
 async function fetchEvolutionChain(id: string): Promise<EvolutionStage[]> {
   // Evolution data comes via a separate request since our API builds it from species + chain endpoints
-  const response = await fetch(`/api/pokemon/${id}`);
+  const response = await fetch(`${API_BASE}/api/pokemon/${id}`);
   if (!response.ok) return [];
   // Evolution chain could be a separate endpoint, but for now we fetch species data
   // We'll use a dedicated fetch — the API layer caches this

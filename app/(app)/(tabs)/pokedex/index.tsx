@@ -1,3 +1,4 @@
+import { API_BASE } from '../../../../lib/apiConfig';
 import { useQuery } from '@tanstack/react-query';
 import { useRouter } from 'expo-router';
 import React, { useState, useCallback, useMemo } from 'react';
@@ -39,7 +40,6 @@ interface PokemonListResult {
 
 // --- API fetch functions ---
 
-const API_BASE = '/api';
 
 async function fetchPokemonList(params: {
   limit: number;
@@ -55,7 +55,7 @@ async function fetchPokemonList(params: {
   if (params.generation) searchParams.set('generation', params.generation);
   if (params.ability) searchParams.set('ability', params.ability);
 
-  const response = await fetch(`${API_BASE}/pokemon/list?${searchParams.toString()}`);
+  const response = await fetch(`${API_BASE}/api/pokemon/list?${searchParams.toString()}`);
   if (!response.ok) {
     throw new Error('Failed to fetch Pokémon list');
   }
@@ -63,7 +63,7 @@ async function fetchPokemonList(params: {
 }
 
 async function fetchPokemonSearch(query: string): Promise<PokemonListItem[]> {
-  const response = await fetch(`${API_BASE}/pokemon/search?q=${encodeURIComponent(query)}`);
+  const response = await fetch(`${API_BASE}/api/pokemon/search?q=${encodeURIComponent(query)}`);
   if (!response.ok) {
     throw new Error('Failed to search Pokémon');
   }

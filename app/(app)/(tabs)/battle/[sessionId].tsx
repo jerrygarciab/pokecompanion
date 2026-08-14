@@ -34,7 +34,7 @@ interface ChatMessage {
 
 // --- Constants ---
 
-const API_BASE = process.env.EXPO_PUBLIC_API_URL ?? '';
+import { API_BASE } from '../../../../lib/apiConfig';
 const RESPONSE_TIMEOUT_MS = 10_000;
 
 const EMPTY_FIELD_CONDITIONS: FieldConditions = {

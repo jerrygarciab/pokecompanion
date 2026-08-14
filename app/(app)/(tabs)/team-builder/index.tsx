@@ -41,7 +41,7 @@ const FORMAT_OPTIONS: { value: CompetitiveFormat; label: string; description: st
 
 // --- API ---
 
-const API_BASE = process.env.EXPO_PUBLIC_API_URL ?? '';
+import { API_BASE } from '../../../../lib/apiConfig';
 
 async function fetchConversations(token: string): Promise<Conversation[]> {
   const response = await fetch(`${API_BASE}/api/teams?type=conversations`, {

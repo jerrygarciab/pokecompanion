@@ -4,7 +4,7 @@ import NetInfo from '@react-native-community/netinfo';
 import type { SyncMutation } from '../stores/uiStore';
 import { useUIStore } from '../stores/uiStore';
 
-const API_BASE = process.env.EXPO_PUBLIC_API_URL ?? '';
+import { API_BASE } from './apiConfig';
 
 const MAX_RETRIES = 3;
 const BASE_DELAY_MS = 1000; // 1s, 2s, 4s exponential backoff

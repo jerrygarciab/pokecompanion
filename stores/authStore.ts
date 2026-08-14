@@ -1,6 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
+import { API_BASE } from '../lib/apiConfig';
 
 export interface User {
   id: string;
@@ -24,7 +25,6 @@ export interface AuthStore {
   isSessionExpired: () => boolean;
 }
 
-const API_BASE = process.env.EXPO_PUBLIC_API_URL ?? '';
 
 export const useAuthStore = create(
   persist<AuthStore>(

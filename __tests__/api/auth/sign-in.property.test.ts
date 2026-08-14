@@ -39,12 +39,15 @@ import handler from '../../../api/auth/sign-in';
 
 // --- Helpers ---
 
+const TEST_ORIGIN = 'http://localhost:8081';
+
 function createMockRequest(body: unknown): VercelRequest {
   return {
     method: 'POST',
     body,
     headers: {
       'content-length': body ? String(JSON.stringify(body).length) : '0',
+      origin: TEST_ORIGIN,
     },
     socket: { remoteAddress: '127.0.0.1' },
   } as unknown as VercelRequest;
@@ -116,6 +119,7 @@ const authErrorArb = fc.constantFrom(...authErrorScenarios);
 
 describe('Property 1: Auth error messages are generic', () => {
   beforeEach(() => {
+    process.env.ALLOWED_ORIGIN = TEST_ORIGIN;
     vi.clearAllMocks();
   });
 

@@ -1,5 +1,7 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
-import { describe, it, expect, vi, beforeEach } from 'vitest';
+import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+
+const TEST_ORIGIN = 'http://localhost:8081';
 
 // Mock lockout module
 vi.mock('../../../api/_lib/lockout', () => ({
@@ -35,6 +37,7 @@ function createMockRequest(options: {
     body: options.body,
     headers: {
       'content-length': options.body ? String(JSON.stringify(options.body).length) : '0',
+      origin: TEST_ORIGIN,
       ...options.headers,
     },
     socket: { remoteAddress: '127.0.0.1' },
@@ -73,6 +76,11 @@ describe('POST /api/auth/sign-in', () => {
   beforeEach(() => {
     vi.clearAllMocks();
     vi.mocked(isAccountLocked).mockResolvedValue(false);
+    process.env.ALLOWED_ORIGIN = TEST_ORIGIN;
+  });
+
+  afterEach(() => {
+    delete process.env.ALLOWED_ORIGIN;
   });
 
   it('returns 405 for non-POST methods', async () => {

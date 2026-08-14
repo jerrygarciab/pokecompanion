@@ -1,3 +1,4 @@
+import { API_BASE } from '../lib/apiConfig';
 import { useQuery } from '@tanstack/react-query';
 import React from 'react';
 import { View, Text, ScrollView, Image, StyleSheet, ActivityIndicator } from 'react-native';
@@ -187,7 +188,7 @@ function getTypeEffectiveness(types: PokemonType[]) {
 // --- Fetch functions ---
 
 async function fetchPokemonDetail(id: string): Promise<PokemonData> {
-  const response = await fetch(`/api/pokemon/${id}`);
+  const response = await fetch(`${API_BASE}/api/pokemon/${id}`);
   if (!response.ok) throw new Error('Failed to fetch Pokémon detail');
   return response.json();
 }

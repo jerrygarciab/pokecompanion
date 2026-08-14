@@ -34,7 +34,7 @@ interface SavedTeam {
 
 // --- API ---
 
-const API_BASE = process.env.EXPO_PUBLIC_API_URL ?? '';
+import { API_BASE } from '../../../../lib/apiConfig';
 
 async function fetchBattleSessions(token: string): Promise<BattleSession[]> {
   const response = await fetch(`${API_BASE}/api/ai/battle-assistant?list=true`, {
