@@ -1,5 +1,11 @@
 import React from 'react';
-import { View, Text, ScrollView, Pressable, StyleSheet } from 'react-native';
+import { View, Text, Pressable, StyleSheet } from 'react-native';
+
+import { useBreakpoint } from '../hooks/useBreakpoint';
+import { TYPE_COLORS } from '../lib/typeColors';
+import { FilterRow } from './FilterRow';
+import { TypeChip } from './TypeChip';
+import { AbilitySearchInput } from './AbilitySearchInput';
 
 export interface FilterOption {
   label: string;
@@ -20,26 +26,11 @@ interface FilterChipsProps {
   onFilterChange: (filters: ActiveFilters) => void;
 }
 
-const POKEMON_TYPES: FilterOption[] = [
-  'normal',
-  'fire',
-  'water',
-  'electric',
-  'grass',
-  'ice',
-  'fighting',
-  'poison',
-  'ground',
-  'flying',
-  'psychic',
-  'bug',
-  'rock',
-  'ghost',
-  'dragon',
-  'dark',
-  'steel',
-  'fairy',
-].map((t) => ({ label: t.charAt(0).toUpperCase() + t.slice(1), value: t, category: 'type' }));
+const POKEMON_TYPES: FilterOption[] = Object.keys(TYPE_COLORS).map((t) => ({
+  label: t.charAt(0).toUpperCase() + t.slice(1),
+  value: t,
+  category: 'type',
+}));
 
 const GENERATIONS: FilterOption[] = Array.from({ length: 9 }, (_, i) => ({
   label: `Gen ${i + 1}`,
@@ -67,56 +58,108 @@ const COMMON_ABILITIES: FilterOption[] = [
 }));
 
 /**
- * Horizontal scrolling filter chips for type, generation, and ability.
- * Tapping an active chip deselects it (toggles off).
+ * Pure function for filter toggle state transitions.
+ * Exported for property-based testing (tasks 8.2, 8.3).
+ *
+ * - If current filter for category === value → set to null (deselect)
+ * - If current filter for category !== value → set to value (select/swap)
+ */
+export function handleFilterPress(
+  category: 'type' | 'generation' | 'ability',
+  value: string,
+  currentFilters: ActiveFilters,
+): ActiveFilters {
+  const currentValue = currentFilters[category];
+  const newValue = currentValue === value ? null : value;
+  return { ...currentFilters, [category]: newValue };
+}
+
+/**
+ * Multi-row responsive filter layout with three independently scrollable rows:
+ * Type (colored chips), Generation (standard chips), and Ability (common chips + search).
+ *
+ * Maintains the existing ActiveFilters interface and onFilterChange callback contract.
  */
 export function FilterChips({ activeFilters, onFilterChange }: FilterChipsProps) {
+  const { isDesktop } = useBreakpoint();
+
   const handlePress = (option: FilterOption) => {
-    const currentValue = activeFilters[option.category];
-    const newValue = currentValue === option.value ? null : option.value;
-    onFilterChange({ ...activeFilters, [option.category]: newValue });
+    onFilterChange(handleFilterPress(option.category, option.value, activeFilters));
   };
 
-  const renderChip = (option: FilterOption) => {
-    const isActive = activeFilters[option.category] === option.value;
-    return (
-      <Pressable
-        key={`${option.category}-${option.value}`}
-        onPress={() => handlePress(option)}
-        style={[styles.chip, isActive && styles.chipActive]}
-        accessibilityRole="button"
-        accessibilityState={{ selected: isActive }}
-        accessibilityLabel={`Filter by ${option.category}: ${option.label}`}
-      >
-        <Text style={[styles.chipText, isActive && styles.chipTextActive]}>{option.label}</Text>
-      </Pressable>
-    );
+  const handleAbilitySelect = (ability: string) => {
+    onFilterChange(handleFilterPress('ability', ability, activeFilters));
   };
 
   return (
-    <View style={styles.container}>
-      <ScrollView
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        contentContainerStyle={styles.scrollContent}
-        accessibilityRole="toolbar"
-        accessibilityLabel="Pokémon filters"
+    <View style={[styles.container, isDesktop && styles.containerDesktop]}>
+      {/* Type row */}
+      <FilterRow
+        label="Type"
+        isDesktop={isDesktop}
+        accessibilityLabel="Filter by Pokémon type"
       >
-        <View style={styles.section}>
-          <Text style={styles.sectionLabel}>Type</Text>
-          {POKEMON_TYPES.map(renderChip)}
-        </View>
-        <View style={styles.divider} />
-        <View style={styles.section}>
-          <Text style={styles.sectionLabel}>Gen</Text>
-          {GENERATIONS.map(renderChip)}
-        </View>
-        <View style={styles.divider} />
-        <View style={styles.section}>
-          <Text style={styles.sectionLabel}>Ability</Text>
-          {COMMON_ABILITIES.map(renderChip)}
-        </View>
-      </ScrollView>
+        {POKEMON_TYPES.map((option) => (
+          <TypeChip
+            key={option.value}
+            type={option.value}
+            label={option.label}
+            isActive={activeFilters.type === option.value}
+            onPress={() => handlePress(option)}
+          />
+        ))}
+      </FilterRow>
+
+      {/* Generation row */}
+      <FilterRow
+        label="Gen"
+        isDesktop={isDesktop}
+        accessibilityLabel="Filter by generation"
+      >
+        {GENERATIONS.map((option) => {
+          const isActive = activeFilters.generation === option.value;
+          return (
+            <Pressable
+              key={option.value}
+              onPress={() => handlePress(option)}
+              style={[styles.chip, isActive && styles.chipActive]}
+              accessibilityRole="button"
+              accessibilityState={{ selected: isActive }}
+              accessibilityLabel={`Filter by generation: ${option.label}`}
+            >
+              <Text style={[styles.chipText, isActive && styles.chipTextActive]}>
+                {option.label}
+              </Text>
+            </Pressable>
+          );
+        })}
+      </FilterRow>
+
+      {/* Ability row */}
+      <FilterRow
+        label="Ability"
+        isDesktop={isDesktop}
+        accessibilityLabel="Filter by ability"
+      >
+        {COMMON_ABILITIES.map((option) => {
+          const isActive = activeFilters.ability === option.value;
+          return (
+            <Pressable
+              key={option.value}
+              onPress={() => handlePress(option)}
+              style={[styles.chip, isActive && styles.chipActive]}
+              accessibilityRole="button"
+              accessibilityState={{ selected: isActive }}
+              accessibilityLabel={`Filter by ability: ${option.label}`}
+            >
+              <Text style={[styles.chipText, isActive && styles.chipTextActive]}>
+                {option.label}
+              </Text>
+            </Pressable>
+          );
+        })}
+        <AbilitySearchInput onSelectAbility={handleAbilitySelect} />
+      </FilterRow>
     </View>
   );
 }
@@ -125,28 +168,8 @@ const styles = StyleSheet.create({
   container: {
     marginVertical: 4,
   },
-  scrollContent: {
-    paddingHorizontal: 16,
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-  },
-  section: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-  },
-  sectionLabel: {
-    fontSize: 11,
-    fontWeight: '600',
-    color: '#666',
-    marginRight: 2,
-  },
-  divider: {
-    width: 1,
-    height: 20,
-    backgroundColor: '#ddd',
-    marginHorizontal: 8,
+  containerDesktop: {
+    maxHeight: 300,
   },
   chip: {
     paddingHorizontal: 10,

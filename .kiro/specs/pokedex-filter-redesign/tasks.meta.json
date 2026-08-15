@@ -1,0 +1,471 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Extract TYPE_COLORS into `lib/typeColors.ts`": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752742802
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752752840
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752911897
+      }
+    ],
+    "1.2 Create `lib/colorContrast.ts` with WCAG contrast utilities": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752742860
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752753629
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752912724
+      }
+    ],
+    "1.3 Write property tests for color contrast (Property 2)": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752742908
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752916553
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753055092
+      }
+    ],
+    "1.4 Write unit tests for `lib/colorContrast.ts`": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752742959
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752917463
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753055904
+      }
+    ],
+    "2.1 Create `components/FilterRow.tsx`": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743007
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752918303
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753056966
+      }
+    ],
+    "2.2 Write unit tests for FilterRow": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743057
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753063600
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753410540
+      }
+    ],
+    "3.1 Create `components/TypeChip.tsx`": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743107
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752919135
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753057701
+      }
+    ],
+    "3.2 Write property tests for TypeChip color formula (Property 1)": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743163
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753064366
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753411584
+      }
+    ],
+    "3.3 Write property tests for accessibility labels (Property 6)": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743218
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753065175
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753412503
+      }
+    ],
+    "4. Checkpoint - Verify utilities and base components": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743275
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754359119
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754389347
+      }
+    ],
+    "5.1 Add `getAllAbilities()` function to `api/_lib/pokeapi.ts`": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743335
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752920071
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753058626
+      }
+    ],
+    "5.2 Create `api/pokemon/abilities.ts` endpoint": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743408
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753066151
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753413424
+      }
+    ],
+    "5.3 Write unit tests for abilities endpoint": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743468
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753420040
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753678522
+      }
+    ],
+    "6.1 Create `components/AutocompleteDropdown.tsx`": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743529
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753067014
+      }
+    ],
+    "7.1 Create `components/AbilitySearchInput.tsx`": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743594
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753420854
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753682791
+      }
+    ],
+    "7.2 Write property tests for ability search filter (Property 3)": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743660
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753695106
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753875787
+      }
+    ],
+    "7.3 Write unit tests for AbilitySearchInput": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743727
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753695965
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753876582
+      }
+    ],
+    "8.1 Refactor `components/FilterChips.tsx` to use multi-row layout": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743797
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753696547
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753877614
+      }
+    ],
+    "8.2 Write property tests for filter toggle state transitions (Property 4)": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743871
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753882737
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754087846
+      }
+    ],
+    "8.3 Write property tests for single active filter invariant (Property 5)": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752743941
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753883759
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754088725
+      }
+    ],
+    "9.1 Update `components/TypeBadge.tsx` to import from `lib/typeColors.ts`": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752744017
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753421912
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753677852
+      }
+    ],
+    "10. Checkpoint - Verify all components integrate correctly": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752744098
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754392880
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754427646
+      }
+    ],
+    "11.1 Write integration tests for FilterChips": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752744180
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754093145
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754350627
+      }
+    ],
+    "12. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786752744267
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754431340
+      },
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754582681
+      }
+    ],
+    "1. Create shared utility modules": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753055961
+      }
+    ],
+    "2. Create FilterRow component": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753410588
+      }
+    ],
+    "3. Create TypeChip component": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753412606
+      }
+    ],
+    "9. Update TypeBadge to use shared type colors": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753677998
+      }
+    ],
+    "5. Create backend abilities endpoint": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753678904
+      }
+    ],
+    "7. Create AbilitySearchInput component": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786753876640
+      }
+    ],
+    "8. Refactor FilterChips orchestrator": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754088794
+      }
+    ],
+    "11. Integration tests": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754350678
+      }
+    ],
+    "6. Create AutocompleteDropdown component": [
+      {
+        "executionId": "00fbb6b1-4495-45ae-a666-e5d36587f0b1",
+        "chatSessionId": "sess_2bceee6f-93cf-4c9b-98ca-3791c4d07cf1",
+        "timestamp": 1786754594492
+      }
+    ]
+  }
+}

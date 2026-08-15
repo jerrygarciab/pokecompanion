@@ -206,6 +206,11 @@ interface RawGenerationResponse {
   pokemon_species: Array<{ name: string; url: string }>;
 }
 
+interface RawAbilityListResponse {
+  count: number;
+  results: Array<{ name: string; url: string }>;
+}
+
 interface RawTypeDetailResponse {
   pokemon: Array<{ pokemon: { name: string; url: string } }>;
 }
@@ -434,5 +439,26 @@ export async function getEvolutionChain(pokemonId: number): Promise<EvolutionSta
     // Then fetch the evolution chain
     const chain = await fetchJson<RawEvolutionChainResponse>(species.evolution_chain.url);
     return flattenChain(chain.chain);
+  });
+}
+
+/**
+ * Fetches the complete list of Pokémon ability name slugs from PokeAPI.
+ *
+ * @returns Array of ability name slugs (e.g., ["adaptability", "aftermath", ...])
+ *
+ * @example
+ * ```typescript
+ * const abilities = await getAllAbilities();
+ * // abilities: ["adaptability", "aftermath", "air-lock", ...]
+ * ```
+ */
+export async function getAllAbilities(): Promise<string[]> {
+  const cacheKey = 'abilities-all';
+  return cachedFetch(cacheKey, async () => {
+    const raw = await fetchJson<RawAbilityListResponse>(
+      `${POKEAPI_BASE}/ability?limit=400`,
+    );
+    return raw.results.map((r) => r.name);
   });
 }
